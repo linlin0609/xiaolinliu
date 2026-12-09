@@ -129,6 +129,28 @@ footer a{color:var(--ink);text-underline-offset:3px}
  footer{padding:28px 0 36px}
 }
 @media(max-width:360px){.wrap{padding-inline:14px}.nav nav{gap:2px}.nav nav a{font-size:11px}.nav .btn{padding-inline:6px;font-size:11px}}
+
+/* Compact mobile hero; desktop remains unchanged. */
+@media(max-width:700px){
+ .nav .wrap{gap:0;padding-block:5px}
+ .nav nav a.hide{min-height:34px}
+ .nav .btn{min-height:32px;padding:4px 8px}
+ .hero{padding:18px 0 12px}
+ .hero .wrap{gap:14px}
+ .hero h1{font-size:clamp(34px,9vw,43px);margin-bottom:10px}
+ .hiring-status{font-size:14px;padding:8px 10px;margin-bottom:12px}
+ .intro-education{font-size:12.5px;margin-bottom:12px;gap:5px}
+ .school-link{padding:5px 8px;gap:6px}
+ .school-logo{width:158px}
+ .school-arrow{font-size:12px}
+ .quote{font-size:13px;margin-bottom:12px;padding-left:10px}
+ .quote cite{font-size:11px}
+ .cta{display:flex;flex-wrap:wrap;gap:6px}
+ .cta .btn{flex:1 1 auto;min-height:40px;padding:5px 9px;font-size:12px;white-space:nowrap}
+ .hero-photo{width:calc(100% + 12px);max-width:none;justify-self:center}
+ .hero-photo .photo{width:100%;height:auto;object-fit:contain;border-radius:10px}
+ .hero-photo figcaption{font-size:11px;margin-top:6px}
+}
 </style>
 </head>
 <body>
