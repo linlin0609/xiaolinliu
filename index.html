@@ -97,6 +97,38 @@ footer a{color:var(--ink);text-underline-offset:3px}
 .hero-photo figcaption{font-size:12px;color:var(--muted);text-align:center;margin-top:12px}
 .hero .wrap>div:first-child{flex:1;min-width:0}
 @media(max-width:700px){.hero .wrap{flex-direction:column;align-items:stretch}.hero-photo{flex:none;width:min(100%,350px);align-self:center}}
+
+/* Mobile layout: keep the same visual hierarchy as desktop. */
+@media(max-width:700px){
+ html{scroll-padding-top:112px}
+ .wrap{padding-inline:20px}
+ .nav .wrap{display:grid;grid-template-columns:1fr;gap:3px;padding-block:9px;min-height:0}
+ .brand{font-size:17px;line-height:1.4}
+ .nav nav{display:flex;flex-wrap:nowrap;justify-content:space-between;gap:4px;width:100%;font-size:12px}
+ .nav nav a.hide{display:inline-flex;align-items:center;min-height:40px}
+ .nav nav a{font-size:12px;white-space:nowrap}
+ .nav .btn{padding:7px 10px;font-size:12px;min-height:36px;display:inline-flex;align-items:center}
+ .hero{padding:24px 0 16px}
+ .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr);gap:24px}
+ .hero h1{font-size:clamp(36px,10vw,48px);margin-bottom:14px;overflow-wrap:normal}
+ .hiring-status{display:flex;width:100%;font-size:15px;line-height:1.45;padding:10px 13px;margin-bottom:18px}
+ .intro-education{font-size:14px;margin-bottom:18px}
+ .school-link{max-width:100%}.school-logo{width:210px}
+ .quote{font-size:15px;margin-bottom:18px}
+ .cta{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .cta .btn{min-height:44px;text-align:center;display:flex;align-items:center;justify-content:center;padding:8px}
+ .hero-photo{width:100%;max-width:480px;justify-self:center;margin:0}
+ .hero-photo .photo{width:100%;height:auto;aspect-ratio:auto;border-radius:12px;box-shadow:none}
+ .hero-photo figcaption{margin-top:8px;font-size:12px}
+ section{padding:32px 0}#about{padding-top:16px}
+ h2{font-size:27px}.lede{margin-bottom:18px}
+ .grid,.feat{grid-template-columns:minmax(0,1fr);gap:12px}
+ .card,.card.big{min-width:0;padding:18px;gap:10px;overflow-wrap:anywhere}
+ .filters{gap:6px;margin-bottom:18px}.filters button{font-size:13px;padding:8px 12px;min-height:40px;max-width:100%}
+ .pub a,footer a{overflow-wrap:anywhere}
+ footer{padding:28px 0 36px}
+}
+@media(max-width:360px){.wrap{padding-inline:14px}.nav nav{gap:2px}.nav nav a{font-size:11px}.nav .btn{padding-inline:6px;font-size:11px}}
 </style>
 </head>
 <body>
