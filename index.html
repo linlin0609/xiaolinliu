@@ -8,19 +8,16 @@
 <meta property="og:title" content="Xiaolin Liu · Software &amp; AI Engineer">
 <meta property="og:description" content="Projects in AI systems, computer vision, XR and data science.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%23f7b7d0'/%3E%3Ctext x='50' y='66' font-size='52' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'%3EXL%3C/text%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%2325282c'/%3E%3Ctext x='50' y='66' font-size='52' font-family='Arial' font-weight='700' fill='white' text-anchor='middle'%3EXL%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#ffffff;--surface:#ffffff;--ink:#2b2430;--muted:#6d6476;--line:#f0d4e2;--accent:#d56b90;--accent-soft:#e3f6fc;--pink:#ffd6e6;--baby:#bfe7f6;--glow:rgba(255,183,210,.6);--r:14px;
+:root{--bg:#f8f7f4;--surface:#ffffff;--ink:#25282c;--muted:#66635e;--line:#ddd9d1;--accent:#776b5b;--accent-soft:#eeeae3;--pink:#e7e1d7;--baby:#25282c;--glow:rgba(37,40,44,.15);--r:14px;
 --sans:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;--disp:"Space Grotesk","Inter",system-ui,sans-serif}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:
-  radial-gradient(ellipse 680px 520px at 100% -8%, rgba(191,231,246,.62), transparent 70%),
-  radial-gradient(ellipse 560px 480px at -6% 0%, rgba(255,214,230,.55), transparent 68%),
-  var(--bg);color:var(--ink);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
 a{color:inherit}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
 .wrap{max-width:1040px;margin:0 auto;padding:0 24px}
@@ -32,23 +29,23 @@ header.nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg
 .nav nav a:hover{color:var(--ink)}
 .btn{display:inline-block;padding:9px 18px;border-radius:999px;font-weight:500;font-size:15px;text-decoration:none;border:1px solid var(--line);background:var(--surface);color:var(--ink);transition:border-color .2s,transform .2s}
 .btn:hover{border-color:var(--accent);transform:translateY(-1px)}
-.btn.primary{background:var(--baby);border-color:#9ed4ea;color:var(--ink)}
+.btn.primary{background:var(--baby);border-color:#25282c;color:#ffffff}
 .hero{position:relative;padding:32px 0 8px;overflow:hidden}
-.hero::before{content:"";position:absolute;width:480px;height:480px;left:-140px;bottom:-200px;background:radial-gradient(circle,var(--glow),transparent 70%);animation:drift 16s ease-in-out infinite alternate}
-.hero::after{content:"";position:absolute;width:540px;height:540px;right:-160px;top:-220px;background:radial-gradient(circle,rgba(191,231,246,.95),transparent 70%);animation:drift 14s ease-in-out infinite alternate-reverse}
-@keyframes drift{to{transform:translate(-50px,40px)}}
+
+
+
 .hero .wrap{position:relative;z-index:1;display:flex;gap:40px;align-items:center;justify-content:space-between}
 .hero h1{font:700 clamp(40px,7vw,68px)/1.05 var(--disp);letter-spacing:-.02em;margin:0 0 14px}
 .role{font-size:clamp(18px,2.4vw,22px);color:var(--muted);margin:0 0 16px;max-width:28em}
 .status{display:inline-flex;align-items:center;gap:10px;padding:7px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:14px;margin-bottom:18px}
-.status i{width:8px;height:8px;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px rgba(34,197,94,.2)}
+.status i{width:8px;height:8px;border-radius:50%;background:#496d59;box-shadow:0 0 0 4px rgba(73,109,89,.17)}
 .quote{margin:0 0 22px;padding-left:16px;border-left:2px solid var(--accent);color:var(--muted);font-style:italic;max-width:30em}
 .cta{display:flex;flex-wrap:wrap;gap:10px}
 .photo{flex:none;width:190px;height:190px;border-radius:50%;object-fit:cover;border:1px solid var(--line);box-shadow:0 0 0 8px var(--accent-soft)}
 section{padding:64px 0}
 #about{padding-top:20px}
-#featured{background:linear-gradient(180deg,rgba(191,231,246,.34),rgba(255,255,255,0) 78%)}
-#projects{background:linear-gradient(180deg,rgba(255,214,230,.42),rgba(255,255,255,0) 72%)}
+#featured{background:var(--bg)}
+#projects{background:var(--bg)}
 h2{font:600 clamp(26px,4vw,34px)/1.2 var(--disp);letter-spacing:-.01em;margin:0 0 10px}
 .lede{color:var(--muted);margin:0 0 32px;max-width:36em}
 .about p{max-width:40em;margin:0 0 16px}
@@ -71,7 +68,7 @@ h2{font:600 clamp(26px,4vw,34px)/1.2 var(--disp);letter-spacing:-.01em;margin:0 
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px}
 .filters button{font:500 14.5px var(--sans);padding:8px 16px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;transition:all .2s}
 .filters button:hover{border-color:var(--accent)}
-.filters button[aria-pressed=true]{background:var(--pink);border-color:#f3b9cf;color:var(--ink)}
+.filters button[aria-pressed=true]{background:var(--pink);border-color:#c1b6a4;color:var(--ink)}
 .card.in{animation:pop .3s ease both}
 @keyframes pop{from{opacity:0;transform:translateY(6px)}}
 .pub a{font-weight:500;text-underline-offset:3px;text-decoration-color:var(--accent)}
@@ -80,12 +77,12 @@ footer .row{display:flex;flex-wrap:wrap;gap:12px 28px;margin:14px 0 24px}
 footer a{color:var(--ink);text-underline-offset:3px}
 @media(max-width:700px){.nav nav a.hide{display:none}.hero{padding:28px 0 8px}.hero .wrap{flex-direction:column-reverse;align-items:flex-start}.photo{width:120px;height:120px}section{padding:48px 0}#about{padding-top:8px}}
 @media(prefers-reduced-motion:reduce){*,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-.history{padding:24px 0 40px}.history-item{padding:17px 0;border-bottom:1px solid var(--line)}.history-item:last-child{border-bottom:0}.history-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px}.history-head h3{font:600 18px/1.35 var(--disp);margin:0}.history-head span{font-size:13px;color:var(--muted);flex-shrink:0}.history-item p{margin:5px 0;color:var(--muted);font-size:15px}.history-item .institution{color:var(--ink);font-weight:500}.quote cite{display:block;font-size:12px;margin-top:3px}.cat,.card .links a{color:#a33f65}.feat{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}.feat{grid-template-columns:repeat(2,minmax(0,1fr))}
+.history{padding:24px 0 40px}.history-item{padding:17px 0;border-bottom:1px solid var(--line)}.history-item:last-child{border-bottom:0}.history-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px}.history-head h3{font:600 18px/1.35 var(--disp);margin:0}.history-head span{font-size:13px;color:var(--muted);flex-shrink:0}.history-item p{margin:5px 0;color:var(--muted);font-size:15px}.history-item .institution{color:var(--ink);font-weight:500}.quote cite{display:block;font-size:12px;margin-top:3px}.cat,.card .links a{color:#685b4b}.feat{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr))}.feat{grid-template-columns:repeat(2,minmax(0,1fr))}
 @media(max-width:900px){.nav .wrap{height:auto;min-height:60px;gap:12px;flex-wrap:wrap;padding-top:10px;padding-bottom:10px}.nav nav{gap:12px;flex-wrap:wrap}.nav nav a.hide{display:inline}.nav nav a{font-size:13px}html{scroll-padding-top:125px}}
 @media(max-width:600px){.wrap{padding:0 16px}.feat{grid-template-columns:1fr}.history-head{flex-direction:column;gap:3px}.nav nav{gap:10px}.nav .btn{padding:5px 10px}.card,.card.big{padding:18px}.hero .wrap{gap:22px}.status{font-size:12px}.hero h1{overflow-wrap:anywhere}}
 .intro-education{display:grid;gap:8px;margin:0 0 18px;font-size:14px;line-height:1.45}.intro-education strong,.intro-education span{display:block}.intro-education strong{font-weight:600}.intro-education span{color:var(--muted)}
 
-.hiring-status{font-size:clamp(15px,2vw,19px);font-weight:600;color:#17613c;background:#edf9f0;border:1px solid #b6e3c4;padding:10px 16px;line-height:1.4;margin:4px 0 22px;max-width:100%;border-radius:12px}
+.hiring-status{font-size:clamp(15px,2vw,19px);font-weight:600;color:#496d59;background:#edf2ed;border:1px solid #c7d6ca;padding:10px 16px;line-height:1.4;margin:4px 0 22px;max-width:100%;border-radius:12px}
 .hiring-status i{flex:none}
 .intro-education{gap:8px;margin-bottom:22px;font-size:15px}
 .school-link{display:inline-flex;align-items:center;gap:9px;width:fit-content;max-width:100%;text-decoration:none;border-radius:6px;background:#fff;padding:8px 12px;}
@@ -94,6 +91,12 @@ footer a{color:var(--ink);text-underline-offset:3px}
 .school-link [hidden]{display:none!important}
 .school-arrow{font-size:15px;color:var(--muted)}
 @media(max-width:700px){.hiring-status{border-radius:12px}.school-logo{width:220px}}
+
+.hero-photo{flex:0 1 350px;min-width:0;margin:0;align-self:center}
+.hero-photo .photo{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:contain;border-radius:18px;box-shadow:0 0 0 5px var(--accent-soft)}
+.hero-photo figcaption{font-size:12px;color:var(--muted);text-align:center;margin-top:12px}
+.hero .wrap>div:first-child{flex:1;min-width:0}
+@media(max-width:700px){.hero .wrap{flex-direction:column;align-items:stretch}.hero-photo{flex:none;width:min(100%,350px);align-self:center}}
 </style>
 </head>
 <body>
@@ -125,7 +128,7 @@ footer a{color:var(--ink);text-underline-offset:3px}
       <a class="btn" href="mailto:xiaolinn.liu@gmail.com">Email</a>
     </div>
   </div>
-  <img class="photo" src="photo.jpg" alt="Portrait of Xiaolin Liu" onerror="this.remove()">
+  <figure class="hero-photo"><img class="photo" src="photo.jpg" alt="Xiaolin Liu on the Brooklyn Bridge at night" onerror="this.parentElement.remove()"><figcaption>Brooklyn Bridge, New York · My first photo in the United States.</figcaption></figure>
 </div></div>
 
 <section id="about" class="about"><div class="wrap">
